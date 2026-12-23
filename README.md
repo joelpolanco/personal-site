@@ -27,7 +27,7 @@ SEO, contact and publishing plumbing is in place. What is left is the cutover â€
 | ------------------ | ----------------------------------------------------------- |
 | `/`                | Intro, spec table, background, current role, what Joel is hired for, latest posts |
 | `/portfolio`       | Sixteen projects in two groups                               |
-| `/media`           | Eight appearances and three talk clips                       |
+| `/media`           | Nine appearances and three talk clips                        |
 | `/resources`       | Twenty-two recommendations in three groups                   |
 | `/blog`            | All 31 posts, filterable by category                         |
 | `/blog/<category>` | One of the six categories                                    |
@@ -108,7 +108,7 @@ extraction time, byte for byte. It runs on `npm test` and again automatically be
 production build, so a broken slug cannot ship.
 
 `tests/content-integrity.test.mjs` guards the counts the extraction verified against the live site:
-sixteen portfolio projects, three homepage testimonials, 22 resources, eight media appearances, three
+sixteen portfolio projects, three homepage testimonials, 22 resources, nine media appearances, three
 talk clips, and every image reference resolving to a file on disk.
 
 ### Re-importing the archive

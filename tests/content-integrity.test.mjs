@@ -117,13 +117,14 @@ test('resources keeps all 22 entries and the homepage keeps four numbered skills
   );
 });
 
-test('media keeps eight appearances and three talk clips', () => {
+test('media keeps nine appearances and three talk clips', () => {
   const media = page('media');
-  assert.equal(media.appearances.length, 8);
+  assert.equal(media.appearances.length, 9);
   assert.equal(media.talkClips.length, 3);
   assert.equal(media.appearances[0].featured, true);
   assert.match(media.appearances[0].url, /facebook\.com/);
   const urls = media.appearances.map((item) => item.url);
+  assert.ok(urls.some((url) => url.includes('podcasts.apple.com') && url.includes('1000808403922')));
   assert.ok(urls.some((url) => url.includes('digitalitnews.com')));
   const ids = media.appearances.map((item) => item.youtubeId).filter(Boolean);
   assert.ok(ids.includes('nPGZUJPEELI'));
